@@ -1,106 +1,158 @@
 @page {
+  size: Letter;
   margin: 0.6in;
 }
 body {
   background: white;
   color: #111;
   font-size: 10pt;
+  line-height: 1.5;
 }
 .wrap {
   width: 100%;
 }
-.nav,
-.hero-actions,
-.hero-note,
-.hero-footer,
-.project-visual,
-.more-projects,
-.contact-section,
-.footer,
-.skip-link {
+.site-header {
+  padding: 0 0 12pt;
+}
+.header-note,
+.resume-link,
+.contents,
+.skip-link,
+.project-figure,
+.contact-bottom,
+.footer {
   display: none;
 }
-.hero {
+.page-layout {
   display: block;
-  padding: 0 0 20px;
 }
-h1 {
-  font-size: 32pt;
-  letter-spacing: -1px;
+.intro {
+  padding: 20pt 0;
 }
-h2 {
+.intro h1 {
+  font-size: 44pt;
+  letter-spacing: -2px;
+  margin-top: 12pt;
+}
+.intro h1 br {
+  display: none;
+}
+.intro-bottom {
+  margin-top: 15pt;
+  gap: 20pt;
+}
+.intro-copy {
+  font-size: 16pt;
+}
+.intro-aside {
+  font-size: 9pt;
+}
+.chapter {
+  padding: 15pt 0 22pt;
+}
+.chapter-heading {
+  margin-bottom: 15pt;
+}
+.chapter-heading h2 {
+  font-size: 17pt;
+}
+.section-lede {
+  font-size: 14pt;
+  margin-bottom: 20pt;
+}
+.article-header h3,
+.project-copy > h3 {
+  font-size: 26pt;
+}
+.case-layout {
+  grid-template-columns: 1fr 130px;
+  gap: 25pt;
+}
+.results strong {
+  font-size: 45pt;
+}
+.results .secondary-result {
+  font-size: 30pt;
+}
+.system-map {
+  background: #f5f5f5;
+  margin-top: 15pt;
+  padding: 12pt;
+}
+.map-flow {
+  grid-template-columns: 1fr 15px 1fr 15px 1.7fr;
+  gap: 7pt;
+}
+.map-flow > ul {
+  display: block;
+  grid-column: auto;
+  border: 0;
+  padding: 0;
+}
+.map-flow > span:nth-of-type(2) {
+  display: block;
+}
+.map-flow li + li {
+  margin-top: 5pt;
+}
+.engineering-note {
+  display: none;
+}
+.technology {
+  font-size: 8pt;
+  margin-top: 10pt;
+}
+.project {
+  display: block;
+  padding: 20pt 0;
+}
+.project-copy > p:not(.small-label):not(.technology) {
+  font-size: 10pt;
+}
+.project-links {
+  font-size: 9pt;
+}
+.infra-intro {
+  gap: 25pt;
+}
+.infra-intro h3 {
   font-size: 24pt;
 }
-.hero-description {
-  font-size: 11pt;
-  max-width: none;
+.infra-intro .prose {
+  font-size: 10pt;
 }
-.work-section,
-.projects-section,
-.about-section {
-  padding: 20px 0;
+.infra-rows article {
+  padding: 14pt 0;
+  grid-template-columns: 20px 130px 1fr;
 }
-.section-heading {
-  margin-bottom: 15px;
+.infra-rows article p:not(.technology) {
+  font-size: 9pt;
 }
-.flagship {
-  background: white;
-  color: #111;
-  border: 1px solid #bbb;
-  padding: 20px;
+.background-layout {
+  gap: 25pt;
 }
-.flagship h3 {
-  font-size: 22pt;
+.toolbox {
+  margin-top: 20pt;
+  padding-top: 15pt;
 }
-.flagship-copy > p,
-.impact p,
-.flow-sources,
-.flow-sources b {
-  color: #333;
+.contact-email {
+  font-size: 24pt;
 }
-.flagship-grid {
-  gap: 25px;
-  padding: 20px 0;
-}
-.impact strong {
-  color: #333;
-  font-size: 65pt;
-}
-.impact-secondary strong {
-  font-size: 28pt;
-}
-.flagship-top,
-.architecture {
-  display: none;
-}
-.tags span {
-  color: #333;
-  border-color: #aaa;
-}
-.kobra {
-  padding: 20px;
-  gap: 20px;
-}
-.project-grid {
-  gap: 25px;
+.article-header,
+.chapter-heading {
+  break-after: avoid;
 }
 .project,
-.experience-row,
+.infra-rows article,
+.timeline article,
 .toolbox {
   break-inside: avoid;
 }
-.project-heading {
-  margin-top: 0;
+a {
+  color: inherit;
 }
-.about-grid {
-  gap: 25px;
-}
-.about-section {
-  background: white;
-}
-.eyebrow {
-  color: #333;
-}
-.contact-location {
-  color: #333;
+.small-label,
+.chapter-caption,
+.technology {
+  color: #444;
 }

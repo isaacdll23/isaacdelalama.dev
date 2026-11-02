@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Isaac De La Lama | Senior Software Engineer</title>
+    <style>
+      @page {
+        size: Letter;
+        margin: 0.48in 0.58in;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #19212b;
+        font-family: Calibri, Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.15;
+      }
+      h1 {
+        margin: 0 0 3pt;
+        font-size: 25pt;
+        line-height: 1.05;
+        font-weight: 700;
+        color: #142d44;
+      }
+      .tagline {
+        font-size: 11pt;
+        font-weight: 700;
+        margin: 0 0 5pt;
+      }
+      .contact {
+        font-size: 9.5pt;
+        line-height: 1.3;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      h2 {
+        margin: 9pt 0 4pt;
+        border-bottom: 0.7pt solid #9daab5;
+        padding-bottom: 2pt;
+        font-size: 10.5pt;
+        letter-spacing: 0.8pt;
+        text-transform: uppercase;
+        color: #142d44;
+      }
+      .role {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10pt;
+        margin-top: 6pt;
+      }
+      .role strong {
+        font-size: 10.5pt;
+      }
+      .date {
+        white-space: nowrap;
+        font-size: 9.5pt;
+      }
+      .stack {
+        font-size: 9.3pt;
+        color: #485563;
+        margin-top: 2pt;
+      }
+      ul {
+        margin: 4pt 0 0;
+        padding-left: 13pt;
+      }
+      li {
+        margin: 0 0 2pt;
+        padding-left: 1pt;
+      }
+      .skills p {
+        margin: 3pt 0;
+      }
+      section,
+      .entry {
+        break-inside: avoid;
+      }
+      .education {
+        display: flex;
+        justify-content: space-between;
+        gap: 10pt;
+      }
+      @media screen {
+        body {
+          width: 8.5in;
+          min-height: 11in;
+          padding: 0.48in 0.58in;
+          background: white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Isaac De La Lama</h1>
+      <p class="tagline">
+        Senior Software Engineer | .NET · Backend Systems · AI Platforms
+      </p>
+      <div class="contact">
+        San Antonio, TX | (956) 203-6507 |
+        <a href="mailto:isaacdll99@gmail.com">isaacdll99@gmail.com</a><br />
+        <a href="https://isaacdelalama.dev">isaacdelalama.dev</a> |
+        <a href="https://github.com/isaacdll23">github.com/isaacdll23</a>
+      </div>
+    </header>
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="entry">
+        <div class="role">
+          <strong>InvoiceCloud — Software Engineer</strong
+          ><span class="date">February 2023–Present</span>
+        </div>
+        <ul>
+          <li>
+            Created and led development of <b>Watchtower</b>, a .NET 10 internal
+            AI support platform that answers questions previously requiring
+            engineering involvement, deflecting approximately
+            <b>180 support requests per month at a 92% deflection rate</b>.
+          </li>
+          <li>
+            Created <b>KOBRA</b>, a Python-based code intelligence pipeline
+            backed by PostgreSQL that indexes all InvoiceCloud repositories,
+            extracting C#, VB.NET, and T-SQL symbols to build a codebase graph.
+          </li>
+          <li>
+            Exposed KOBRA’s code graph through Microsoft Agent Framework
+            tooling, combining codebase relationships with live source-code
+            inspection to support engineering investigations.
+          </li>
+          <li>
+            Architected Watchtower as a modular monolith and integrated
+            production telemetry, customer context, and allowlisted database
+            access, enabling investigations across application code, telemetry,
+            customer context, and operational data.
+          </li>
+          <li>
+            Built a vector indexing pipeline across internal documentation,
+            issue tracking, and source control to support semantic search and
+            context-aware answers.
+          </li>
+          <li>
+            Developed and maintained .NET payment processing and funding
+            systems, including data ingestion and export workflows focused on
+            correctness, performance, and auditability.
+          </li>
+          <li>
+            Implemented production monitoring, observability, and alerting to
+            support reliability and incident investigation.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="role">
+          <strong>APX Stream — Software Developer</strong
+          ><span class="date">January 2023–February 2023</span>
+        </div>
+        <ul>
+          <li>
+            Improved performance and reliability of proprietary automated data
+            distribution software.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="role">
+          <strong>Geek Squad, Best Buy — Consultation Agent</strong
+          ><span class="date">July 2021–January 2023</span>
+        </div>
+        <ul>
+          <li>
+            Diagnosed and repaired software and hardware issues across
+            <b>400+ customer devices</b>, explaining technical findings and
+            solutions to nontechnical clients.
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="entry">
+        <div class="role">
+          <strong>Wisp — Containerized Agent Workspace Platform</strong>
+        </div>
+        <div class="stack">TypeScript, Node.js, Docker, Sysbox</div>
+        <ul>
+          <li>
+            Built an agent workspace platform combining persistent project
+            coordination with disposable container environments for executing
+            commands, modifying files, and running development tools.
+          </li>
+          <li>
+            Improved long-conversation responsiveness through incremental
+            history rendering, reducing initial DOM elements from approximately
+            <b>19,400 to 1,350</b> in a production browser check while
+            preserving access to earlier messages.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="role">
+          <strong
+            >Self-Hosted Infrastructure — Linux Application Platform</strong
+          >
+        </div>
+        <div class="stack">
+          Linux, Docker Compose, Traefik, Woodpecker CI, Grafana,
+          VictoriaMetrics
+        </div>
+        <ul>
+          <li>
+            Operate containerized applications on Linux servers with Traefik
+            routing and automated TLS; build and publish commit-tagged images
+            through Woodpecker CI and a private container registry.
+          </li>
+          <li>
+            Configured centralized host metrics and system logs, plus daily
+            backups with automated restore checks for persistent agent workspace
+            data.
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p>
+        <b>Languages &amp; Frameworks:</b> C#, Python, .NET 10, ASP.NET Core,
+        SQL, JavaScript, TypeScript, React, Node.js, Microsoft Agent Framework
+      </p>
+      <p>
+        <b>Architecture &amp; Data:</b> Modular monoliths, Clean Architecture,
+        domain-driven design, test-driven development, SQL Server, PostgreSQL,
+        vector search
+      </p>
+      <p>
+        <b>Infrastructure &amp; Observability:</b> Docker, Linux, CI/CD,
+        Jenkins, NGINX, Grafana, SigNoz
+      </p>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <div class="education">
+        <div><b>Texas State University</b><br />B.S. in Computer Science</div>
+        <span class="date">December 2022</span>
+      </div>
+    </section>
+  </body>
+</html>
